@@ -97,6 +97,7 @@
 ||rfgfdh.eu.cc^
 ||fcvxzda.eu.cc^
 ||wep-tel-zsp.top^
+||hiddenbar.app^
 
 ! 中華電信釣魚
 ||svpchts.com^
