@@ -99,6 +99,7 @@
 ||wep-tel-zsp.top^
 ||wea-tel-cxe.top^
 ||hiddenbar.app^
+||hiddenbar.app^
 
 ! 密碼管理軟體釣魚
 ||paydayloansplantationfl.com^
