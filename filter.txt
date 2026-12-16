@@ -119,7 +119,6 @@ bnext.com.tw##.support-pumpkin
 ! 包含自動影片廣告
 bnext.com.tw###my-idle-wrapper:remove()
 bnext.com.tw##div[class^="relative side-pos"]:remove()
-bnext.com.tw#%#//scriptlet('prevent-setTimeout')
 
 ! 商周
 www.businessweekly.com.tw##.ins-top-cover
@@ -147,7 +146,7 @@ cw.com.tw##div[class$="idlebox__opened"]
 cw.com.tw##div[gtm-name="Paywall_bar_sub"]
 ! TVBS
 news.tvbs.com.tw##[class="advertising_lightbox"]
-news.tvbs.com.tw##[class="idle_lightbox2"]
+news.tvbs.com.tw##.idle_lightbox2
 tvbs.com.tw##div[class="time_limit"]
 news.tvbs.com.tw#%#//scriptlet('set-cookie-reload', 'no_web_push', 'true')
 ! CNA 新聞
@@ -176,7 +175,6 @@ storm.mg##.notify_wordings
 ! techbang
 ||techbang.com/pages/idle_popup
 techbang.com###idle-container
-techbang.com#%#//scriptlet('prevent-setInterval')
 www.techbang.com##div[class^="pcadv_"]
 www.techbang.com##div[class^="phone-ads"]
 
@@ -205,14 +203,14 @@ shoppingdesign.com.tw#$#.IdleBox { display: none !important; }
 niusnews.com##div[class="fixed-footer-ad"]
 
 ! 蘋果新聞
-tw.nextapple.com#%#//scriptlet('remove-attr', 'preload', 'video')
-tw.nextapple.com#%#//scriptlet('remove-attr', 'autoplay', 'video')
-tw.nextapple.com#%#//scriptlet('set-cookie-reload', 'app_popup', '1')
-tw.nextapple.com##div[id="appPromoteBtn"]
-tw.nextapple.com##div[class="scrollToAD"]
-tw.nextapple.com##div[class="na-ad-m"]
-tw.nextapple.com##div[class="na-ad-pc"]
-tw.nextapple.com##div[id="lrec01"]
+news.nextapple.com#%#//scriptlet('remove-attr', 'preload', 'video')
+news.nextapple.com#%#//scriptlet('remove-attr', 'autoplay', 'video')
+news.nextapple.com#%#//scriptlet('set-cookie-reload', 'app_popup', '1')
+news.nextapple.com##div[id="appPromoteBtn"]
+news.nextapple.com##div[class="scrollToAD"]
+news.nextapple.com##div[class="na-ad-m"]
+news.nextapple.com##div[class="na-ad-pc"]
+news.nextapple.com##div[id="lrec01"]
 
 ! Yahoo 新聞
 tw.news.yahoo.com##div[data-content="廣告"]:remove()
@@ -297,9 +295,6 @@ dcard.tw##div[class^="atm"]:has(> div[id^="div-gpt-ad"])
 dcard.tw#?#button[-ext-contains="/app 內打開/i"]
 dcard.tw##div[class]:has(> button[class]:has-text(/用 App 查看完整內容/))
 
-! PTT 相關
-||pttbrain.herokuapp.com/api/ptt/metric/user-geo-distributions^$document
-
 ! 飛比價格
 feebee.com.tw###event_flybee_idle
 feebee.com.tw#%#//scriptlet('set-cookie-reload', 'flybee_float', 'false')
@@ -372,9 +367,9 @@ managertoday.com.tw##.social_item
 @@||amazonaws.com/storage.liveabc.com/ads/*
 
 ! Money 錢
-moneynet.com.tw#?#button[-ext-contains="開啟APP閱讀全文"]
-moneynet.com.tw###mobile-ad-bottom
-moneynet.com.tw##.forArticleTagSwitch p:last-of-type
+money.cmoney.tw#?#button[-ext-contains="開啟APP閱讀全文"]
+money.cmoney.tw###mobile-ad-bottom
+money.cmoney.tw##.forArticleTagSwitch p:last-of-type > a[href^="https://cmy.tw/"]:has(> img)
 
 ! cio
 cio.com.tw##div[class^="dialog-widget"]
@@ -400,16 +395,9 @@ mobile01.com##div[id="idle_content"]
 ||www.mobile01.com/ajax/*/idlebox.php^
 ! 封鎖錯誤
 ! ||attach2.mobile01.com/js/jquery-fancybox/jquery-fancybox-min.js^
-times.hinet.net#%#//scriptlet('prevent-setTimeout', 'idleOpen')
-times.hinet.net##div[id="popSetting"]
-times.hinet.net##div[class^="ADbn"]
-times.hinet.net##div[id="kayakWidgetright"]
-times.hinet.net##div[id="kayakWidgetnews"]
-||times.hinet.net/resources/css/idle.css*
 ||player.svc.litv.tv/v3/ppnio.js^$domain=hinet.net
 ||adsv.svc.litv.tv^
 ||player.svc.litv.tv/v3/ppnif.html^$domain=hinet.net
-||vatrack.hinet.net^
 edh.tw$@$script[tag-content="showidletime"]
 edh.tw##iframe[id="_popIn_log"]
 edh.tw##span[id="fix-corner"]
@@ -492,7 +480,6 @@ techritual.com##div[class="td_block_inner td-mc1-wrap"]
 ||onevision.com.tw^$third-party
 ||popin.cc^$third-party
 ||static.cloudflareinsights.com^
-||static.cloudflareinsights.com/beacon.min.js
 ||taboola.com^$third-party
 ||tagtoo.co^$third-party
 ||track.beanfun.com^$third-party

@@ -6,14 +6,13 @@ www.setn.com##div[id="donateBtn"]
 www.setn.com##div[class="hotnav-bar"]
 www.setn.com##div[class="readmoreCont"]
 www.setn.com##div[class="tagNewsArea"]
-www.setn.com##div[class="newsTextADBox"]
 www.setn.com##div[class="extendnews"]
 www.setn.com##div[class="ai_area_m"]
 www.setn.com##.page-float
 www.setn.com##div[id="scroll"]
 www.setn.com##div[class="page-pre-area"]
 www.setn.com##div[class="page-next-area"]
-www.setn.com##.livevodBox setn.com###LiveVOD
+setn.com##[id="LiveVOD" i]
 ||www.setn.com/VOD.aspx?IsLive=true
 www.setn.com##div[class="video-container"]
 www.setn.com##.news-all-area:has(> .hotnews-title-area)
@@ -24,12 +23,11 @@ www.setn.com##div[id="KeywordCloud"]
 www.setn.com##div[data-layid="ChannelArea"]
 www.setn.com##div[class="channelBox"]
 www.setn.com##div[class="social-media-icon"]
-www.setn.com##div[class="video-container livevodBox"]
+www.setn.com##.livevodBox
 www.setn.com##.newsTextADBox
 www.setn.com##.news-area-ad
 www.setn.com##.page-project-area
 www.setn.com##.ad
-www.setn.com##div[id="KeywordCloud"]
 
 ! 自由時報
 news.ltn.com.tw#$#div[class="headerP_high"] { height: 100px !important;}
@@ -233,18 +231,18 @@ www.mirrormedia.mg#$#article { margin: unset !important; max-width: unset !impor
 ||www.mirrormedia.mg^$cookie=/AviviD.+/
 
 ! 壹蘋新聞
-tw.nextapple.com##a[class="app-m"]
-tw.nextapple.com##aside[id="side-bar"]
-tw.nextapple.com##div[class="post-related partner"]
-tw.nextapple.com##div[class="post-comments"]
-tw.nextapple.com##div[class="tags"]
-tw.nextapple.com#$#div[id="main-content"] { width: 100% !important;}
-tw.nextapple.com##a:has-text(/推薦新聞/)
-tw.nextapple.com##a[href^="https://reporting.nextapple.com"]
-tw.nextapple.com##hr
-tw.nextapple.com##div[class="scrollTool"]
-tw.nextapple.com##div#top-slider
-tw.nextapple.com##div#marquee
+news.nextapple.com##a[class="app-m"]
+news.nextapple.com##aside[id="side-bar"]
+news.nextapple.com##div[class="post-related partner"]
+news.nextapple.com##div[class="post-comments"]
+news.nextapple.com##div[class="tags"]
+news.nextapple.com#$#div[id="main-content"] { width: 100% !important;}
+news.nextapple.com##a:has-text(/推薦新聞/)
+news.nextapple.com##a[href^="https://reporting.nextapple.com"]
+news.nextapple.com##hr
+news.nextapple.com##div[class="scrollTool"]
+news.nextapple.com##div#top-slider
+news.nextapple.com##div#marquee
 
 # 遠見雜誌
 gvm.com.tw##section[class^="newsletter"]
