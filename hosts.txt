@@ -97,7 +97,11 @@
 ||rfgfdh.eu.cc^
 ||fcvxzda.eu.cc^
 ||wep-tel-zsp.top^
+||wea-tel-cxe.top^
 ||hiddenbar.app^
+
+! 密碼管理軟體釣魚
+||paydayloansplantationfl.com^
 
 ! 中華電信釣魚
 ||svpchts.com^
@@ -273,6 +277,7 @@
 ||myship-tw-711.us.cc^
 ||d9h7.top^
 ||jaif.top^
+||iopenmallbyt.com^
 
 ||shovel-heroes.com^
 ||uts-front.line-apps.com^
