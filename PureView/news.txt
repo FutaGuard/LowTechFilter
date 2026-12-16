@@ -139,7 +139,6 @@ www.setn.com##div[class="coniBtn coniLoginBtn"]
 www.setn.com##div[class="col-lg-3 col-md-4 hidden-sm hidden-xs hidden-print contRight"]
 www.setn.com##div[class="clearfix"]
 www.setn.com##div[class="tagNewsArea hidden-print"]
-www.setn.com##div[class="AIProjects"]
 www.setn.com##.alert-message.alert-message-warning.hidden-print
 www.setn.com##.page-social-area.hidden-print
 www.setn.com##.hidden-print.bottom-buffer
@@ -304,7 +303,7 @@ managertoday.com.tw##a[title="加入經理人LINE好友"]
 managertoday.com.tw##div[id="datamagic"]
 managertoday.com.tw##div[class="sidebar1_A"]
 managertoday.com.tw##.pumpkinbanner
-managertoday.com.tw##div:matches-attr("wire:id")
+managertoday.com.tw##div[wire\:id][x-init*="isSubscribe"]
 managertoday.com.tw##div[id="my-idle-wrapper"]
 managertoday.com.tw##div[class="edm-form-panel"]
 managertoday.com.tw##a[data-dl_item="magazine_list"]:nth-ancestor(3)
@@ -316,18 +315,18 @@ news.cnyes.com##aside
 news.cnyes.com##h2[class$="theme-slick"]:nth-ancestor(1)
 
 ! 壹蘋新聞
-tw.nextapple.com##a[class="app"]
-tw.nextapple.com##aside[id="side-bar"]
-tw.nextapple.com##div[class="post-related partner"]
-tw.nextapple.com##div[class="post-comments"]
-tw.nextapple.com##div[class="tags"]
-tw.nextapple.com#$#div[id="main-content"] { width: 100% !important;}
-tw.nextapple.com##a:has-text(/推薦新聞/)
-tw.nextapple.com##a[href^="https://reporting.nextapple.com"]
-tw.nextapple.com##hr
-tw.nextapple.com##div[class="scrollTool"]
-tw.nextapple.com##div#top-slider
-tw.nextapple.com##div#marquee
+news.nextapple.com##a[class="app"]
+news.nextapple.com##aside[id="side-bar"]
+news.nextapple.com##div[class="post-related partner"]
+news.nextapple.com##div[class="post-comments"]
+news.nextapple.com##div[class="tags"]
+news.nextapple.com#$#div[id="main-content"] { width: 100% !important;}
+news.nextapple.com##a:has-text(/推薦新聞/)
+news.nextapple.com##a[href^="https://reporting.nextapple.com"]
+news.nextapple.com##hr
+news.nextapple.com##div[class="scrollTool"]
+news.nextapple.com##div#top-slider
+news.nextapple.com##div#marquee
 
 # 花蓮最速報
 hsnews.com.tw##div[id="sp-left"]
