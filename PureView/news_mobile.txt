@@ -1,4 +1,7 @@
 !  三立新聞
+www.setn.com##article.article_wrap .ai_article_wrap
+www.setn.com##article.article_wrap .more_news_list_wrap
+www.setn.com##article.article_wrap .article_other_wrap > :is(.feature_wrap, .article_tap_wrap, .further_reading_wrap, .live_list_part02_wrap, .hot_news_list_wrap, .top_stories_wrap, .about_news_list_wrap, .other_news_ad_wrap)
 www.setn.com##div[class="newsflashBox"]
 www.setn.com##div[class="right-area"]
 www.setn.com##div[id="coniBox"]
