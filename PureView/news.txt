@@ -133,6 +133,8 @@ newtalk.tw#$#div[id="left_column"] { width: unset !important; }
 newtalk.tw##div[class="group w3"]
 
 ! 三立新聞
+www.setn.com##article.article_wrap ~ aside.aside_wrap
+www.setn.com#$#.main_column_area > article.article_wrap { width: 100% !important; }
 www.setn.com##div[class="header-area hidden-print"]
 www.setn.com##div[class="hotnav-bar"]
 www.setn.com##div[class="coniBtn coniLoginBtn"]

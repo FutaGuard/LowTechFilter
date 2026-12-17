@@ -70,6 +70,29 @@ www.setn.com###bar_ad
 www.setn.com##.ad
 www.setn.com##.readmoreCont:upward(1)
 
+! 文章右欄廣告
+www.setn.com##article.article_wrap ~ aside.aside_wrap .ad_wrap
+www.setn.com##article.article_wrap ~ aside.aside_wrap [id^="compass-fit-"]
+www.setn.com##article.article_wrap ~ aside.aside_wrap #_popIn_recommend_side_onlyAd
+
+! 頁首、內文及文末廣告
+www.setn.com##.breaking_news_ad_wrap:has(#gad_setn_rwd_super_all_m)
+www.setn.com##article.article_wrap .read-content-ad
+www.setn.com##article.article_wrap .part02_ad_320x100_wrap
+www.setn.com##article.article_wrap .news_ad_wrap
+www.setn.com##article.article_wrap [id^="compass-fit-"]
+www.setn.com##article.article_wrap ._popIn_recommend_article_ad
+www.setn.com##article.article_wrap .other_news_ad_wrap:has(#_popIn_recommend_new:empty)
+
+! 浮動及底部廣告
+www.setn.com##.page_tool_wrap > .ad_wrap:has(#floatIconAD)
+www.setn.com##[id^="footerFullAD"]
+||ad.setn.com/Ads/ShowAds/SETN/setn_footer_setn^$subdocument,domain=www.setn.com
+
+! 閒置 5 分鐘後的推薦彈窗
+||www.setn.com/newspopup/$xmlhttprequest,domain=www.setn.com
+www.setn.com##.popup_inactive_wrap
+
 ! 直播
 www.setn.com##div[class^="InstreamDom"]:remove()
 www.setn.com###liveFrame_1:upward(1):remove()
