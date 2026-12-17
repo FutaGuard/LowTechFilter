@@ -89,6 +89,10 @@ www.setn.com##.page_tool_wrap > .ad_wrap:has(#floatIconAD)
 www.setn.com##[id^="footerFullAD"]
 ||ad.setn.com/Ads/ShowAds/SETN/setn_footer_setn^$subdocument,domain=www.setn.com
 
+! 閒置 5 分鐘後的推薦彈窗
+||www.setn.com/newspopup/$xmlhttprequest,domain=www.setn.com
+www.setn.com##.popup_inactive_wrap
+
 ! 直播
 www.setn.com##div[class^="InstreamDom"]:remove()
 www.setn.com###liveFrame_1:upward(1):remove()
