@@ -60,6 +60,9 @@ news.ltn.com.tw##div[class="see_more boxTitle"]
 news.ltn.com.tw##div[class="todaynews boxTitle"]
 news.ltn.com.tw##div[class="footermenu"]
 news.ltn.com.tw##div[data-desc="重要專題"]:nth-ancestor(1)
+news.ltn.com.tw#$#section.content940 { width: 100% !important; max-width: 100% !important; float: none !important; }
+! 自由時報：內文無限捲動載入下一篇
+||news.ltn.com.tw/articleAjax/
 
 3c.ltn.com.tw##aside
 3c.ltn.com.tw##div[class="top boxTitle boxText"]

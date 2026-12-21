@@ -50,6 +50,7 @@ health.udn.com###overlay_show_box
 ! 自由時報
 ltn.com.tw##div[data-desc="內廣"]
 ltn.com.tw##div[class="idle_lightbox_target"]
+||cache.ltn.com.tw/js/rwd_idlepage.js
 news.ltn.com.tw#%#//scriptlet('set-cookie', 't_gid', '1')
 ltn.com.tw#%#//scriptlet('set-cookie-reload', 'softPush', '1')
 news.ltn.com.tw#%#//scriptlet('set-local-storage-item', 'taboola global:local-storage-keys', 'emptyObj')
@@ -181,6 +182,8 @@ www.cna.com.tw##.jsADslot
 www.cna.com.tw##.js_top_ad
 www.cna.com.tw##.adslot_infinite
 www.cna.com.tw##.top_ad
+www.cna.com.tw##.media:has(> .noWidthMedia > a[href^="https://lin.ee/"])
+www.cna.com.tw###crossAdWrapper
 ! CNA 全球視野
 www.cna.com.tw##.MarketPC
 www.cna.com.tw##.MarketMB
