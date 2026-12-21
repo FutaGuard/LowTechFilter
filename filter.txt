@@ -462,6 +462,8 @@ ctwant.com##div[class="m-adpopup"]
 ! nownews
 nownews.com##.adBlk
 nownews.com##.ad-blk1
+nownews.com#%#//scriptlet('prevent-setInterval', 'genIdleHtml')
+nownews.com##.modal.ad:has(> .idle-video)
 
 ! DayBuy
 daybuy.tw##div[id="top_ad"]

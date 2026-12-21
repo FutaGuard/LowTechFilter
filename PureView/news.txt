@@ -212,9 +212,13 @@ nownews.com##div[class="rightCol-container"]
 nownews.com##div[class="topic-container"]
 nownews.com##.hotnews-top
 nownews.com##div[class="related-item"]
-nownews.com##div[id="divRcNews"]
+nownews.com###divRcNews
+nownews.com##.article-content > .google-news
+nownews.com##.article-content > .social-bar
+nownews.com###gim-bot-tool
 nownews.com##div[class="fbBlk"]
-nownews.com#$#div[class="leftCol"] { width: calc(90% - 2em) !important }
+nownews.com##.flexCol > :is(.rightCol, .rightmostCol)
+nownews.com#$#div[class="leftCol"] { width: 100% !important; max-width: 100% !important; flex: 1 1 100% !important; }
 nownews.com##div[class="event-holder"]
 
 ! technews 科技新報
