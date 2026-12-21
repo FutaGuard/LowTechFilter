@@ -159,6 +159,8 @@ www.cna.com.tw##.jsADslot
 www.cna.com.tw##.js_top_ad
 www.cna.com.tw##.adslot_infinite
 www.cna.com.tw##.top_ad
+www.cna.com.tw##.media:has(> .noWidthMedia > a[href^="https://lin.ee/"])
+www.cna.com.tw###crossAdWrapper
 ! CNA 全球視野
 www.cna.com.tw##.MarketPC
 www.cna.com.tw##.MarketMB
