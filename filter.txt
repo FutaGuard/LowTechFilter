@@ -446,6 +446,9 @@ money.udn.com#%#//scriptlet('set-local-storage-item', '_ss_pp_id', '')
 money.udn.com#%#//scriptlet('prevent-addEventListener', 'click')
 money.udn.com##div[id="show_box"]
 money.udn.com##div[id="bottomAd"]
+[$path=/industry]money.udn.com##.subscribe-page-paywall
+[$path=/industry]money.udn.com##body:has(.subscribe-page-paywall.paywall-active) .drop-down-mask
+[$path=/industry]money.udn.com#$#body:has(.subscribe-page-paywall.paywall-active) { overflow: visible !important; }
 ||cimg.cnyes.cool/prod/adContent/*
 news.cnyes.com##img[alt$="ad"]
 news.cnyes.com##div[class="_1ePH"]
