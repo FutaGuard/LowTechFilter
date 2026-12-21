@@ -73,6 +73,10 @@ www.storm.mg##div[data-test-comp="HotPlaying"]
 www.storm.mg##div:has(> div > div[data-test-comp="SideSponsorPopular"])
 www.storm.mg##div:has(> div > .adGeneral[data-unit-path*="hotNews"])
 
+! Cool3C
+cool3c.com##.article-row ~ section.readmore
+cool3c.com##body:has(.article-row) footer
+
 ! UDN
 udn.com##[class="udn--event__holder"]
 udn.com##[class="orange-promotion"]

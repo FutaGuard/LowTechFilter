@@ -189,17 +189,12 @@ www.storm.mg##.lobbyButton
 www.storm.mg#$#div:has(> #editorWrapper) { width: 100% !important; }
 
 ! Cool3C
-www.cool3c.com##div[class$="side-sync-inner"]
-www.cool3c.com##aside
-www.cool3c.com##a[data-gtm-label="Comment"]
-cool3c.com##.header-group-wrapper
 cool3c.com##div[class="navigation"]
 cool3c.com##div[class="input-group"]
-cool3c.com##div[class="row related"]
-cool3c.com##div[class="row source"]
-cool3c.com##section[class="block comment-area"]
-cool3c.com##section[class="block readmore row"]
-cool3c.com##div[class="footers-group-custom"]
+cool3c.com##.article-row ~ section.readmore
+cool3c.com##body:has(.article-row) footer
+cool3c.com##.article-row > .content-side
+cool3c.com#$#.article-row > .content-main { width: 100% !important; max-width: 100% !important; flex: 1 1 100% !important; }
 ||www.cool3c.com/article/*/infinite^$jsonprune=\$.result
 
 ! 電腦王阿達
