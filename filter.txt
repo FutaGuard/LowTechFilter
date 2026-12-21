@@ -193,6 +193,8 @@ www.cna.com.tw##.SubscriptionInner
 www.cna.com.tw##.mySubscriptionInner
 ! 風傳媒
 storm.mg#%#//scriptlet('prevent-setTimeout', '', '1200000')
+storm.mg##[data-test-comp="ArticleIdleDialog"]
+storm.mg#$#body:has([data-test-comp="ArticleIdleDialog"][style*="z-index"]:not([style*="display: none"])) { overflow: auto !important; padding-right: 0 !important; }
 storm.mg##.adGeneral
 ! techbang
 ||techbang.com/pages/idle_popup
