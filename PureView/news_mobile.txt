@@ -44,14 +44,19 @@ news.ltn.com.tw##div[id="marqueeHeader"]
 ||news.ltn.com.tw/articleAjax/
 
 ! Yahoo 新聞
-tw.news.yahoo.com##div[id="module-view-comments"]
-tw.news.yahoo.com##p[class="read-more-vendor"]
-tw.news.yahoo.com##p[class="read-more-editor"]
+tw.news.yahoo.com##main:has(.module-article-body) ~ div[class*="w-article-aside"]
+tw.news.yahoo.com##.recommendation-contents
+tw.news.yahoo.com##iframe[id^="mkt-iframe-"]
+tw.news.yahoo.com##p.read-more-vendor
+tw.news.yahoo.com##p.read-more-editor
+tw.news.yahoo.com##.comments-wrapper
+tw.news.yahoo.com##div[id^="post-article-stream-"]
+tw.news.yahoo.com##section[id^="related-recommended-"]
+tw.news.yahoo.com##div[id="module-more-recommendation"]
+tw.news.yahoo.com##div[id="module-article-challenge"]
+tw.news.yahoo.com##.module-article-body ~ .module-article-body
+tw.news.yahoo.com##.module-article-body > div:has(> hr:last-child)
 ||tw.news.yahoo.com^$cookie=*;maxAge=10;sameSite=lax
-tw.news.yahoo.com##ul[class^="caas-list"]
-tw.news.yahoo.com##a:matches-attr("data-i13n")
-tw.news.yahoo.com##div[id="module-relatedStories"]
-tw.news.yahoo.com##div[id="module-originalContents"]
 
 ! 旺旺中時
 !#if (adguard && adguard_app_android)

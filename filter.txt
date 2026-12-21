@@ -239,8 +239,11 @@ news.nextapple.com##div[class="na-ad-pc"]
 news.nextapple.com##div[id="lrec01"]
 
 ! Yahoo 新聞
-tw.news.yahoo.com##div[data-content="廣告"]:remove()
-tw.news.yahoo.com##li[id^="gemini-item"]
+tw.news.yahoo.com##div[id^="sda-"]
+tw.news.yahoo.com##.stream-taboola-ad
+tw.news.yahoo.com##aside[aria-label="頂部廣告"]
+tw.news.yahoo.com##div[id="module-desktop-anchored-ad"]
+tw.news.yahoo.com##div[id="promote-banner"]
 tw.news.yahoo.com#%#//scriptlet('abort-current-inline-script', 'initCode')
 tw.news.yahoo.com#%#//scriptlet('set-local-storage-item', 'download-wall', 'undefined')
 tw.news.yahoo.com#%#//scriptlet('set-local-storage-item', 'appPromoBanner', 'undefined')

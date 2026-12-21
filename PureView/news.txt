@@ -80,15 +80,16 @@ ec.ltn.com.tw##ul[class="todaynews"]
 ec.ltn.com.tw##div[class="top boxTitle"]
 
 ! Yahoo 新聞
-tw.news.yahoo.com##aside[id="AsideStream"]
-tw.news.yahoo.com##div[id="community-bar-container"]
-tw.news.yahoo.com##div[id="module-moreStories"]
-tw.news.yahoo.com##div[class="_yb_vfqfy"]
-tw.news.yahoo.com##div[class="_yb_5m1ny _yb_wmcw7"]
-tw.news.yahoo.com##div[id="postArticle"]
-tw.news.yahoo.com##iframe[id="mktIframe"]
-tw.news.yahoo.com#$#div[class^="W($mainColWidth)"] { width: unset !important;}
-tw.news.yahoo.com#$#div[class="caas-body"] { padding-right: unset !important; }
+tw.news.yahoo.com##main:has(.module-article-body) ~ div[class*="w-article-aside"]
+tw.news.yahoo.com##.recommendation-contents
+tw.news.yahoo.com##iframe[id^="mkt-iframe-"]
+tw.news.yahoo.com##p.read-more-vendor
+tw.news.yahoo.com##p.read-more-editor
+tw.news.yahoo.com##div[id="module-coview"]
+tw.news.yahoo.com##.comments-wrapper
+tw.news.yahoo.com#$#main:has(.module-article-body) { width: 100% !important; }
+tw.news.yahoo.com#$#.module-article-body > div { max-width: 100% !important; }
+tw.news.yahoo.com#$#.module-article-body article { max-width: 100% !important; }
 
 ! 鏡新聞
 www.mirrormedia.mg##section[class="header-nav-topic"]
