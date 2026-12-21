@@ -192,12 +192,8 @@ www.cna.com.tw##.MarketSquare
 www.cna.com.tw##.SubscriptionInner
 www.cna.com.tw##.mySubscriptionInner
 ! 風傳媒
-storm.mg#%#//scriptlet('abort-current-inline-script', 'show_idle_alert')
-storm.mg#%#//scriptlet('abort-current-inline-script', 'show_new7_popup')
-storm.mg#%#//scriptlet('abort-current-inline-script', 'show_popup_ad')
-storm.mg##div[class="popup_wrapper"]
-storm.mg##div[data-addom="storm_ad_wrapper"]
-storm.mg##.notify_wordings
+storm.mg#%#//scriptlet('prevent-setTimeout', '', '1200000')
+storm.mg##.adGeneral
 ! techbang
 ||techbang.com/pages/idle_popup
 techbang.com###idle-container
