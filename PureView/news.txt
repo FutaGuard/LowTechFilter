@@ -114,6 +114,9 @@ ettoday.net##div[class="et_ad_group_1"]
 ettoday.net##div[class="menu_2"]
 [$path=/news]ettoday.net#$#div[class="c1"] { width: unset !important; }
 ettoday.net##div[id="hot_area"]
+[$path=/news]ettoday.net##.c1 > .clip-video
+[$path=/news]ettoday.net##.et_epaper_box_pc
+[$path=/news]ettoday.net##.story p:has(> a[href^="https://www.mirrormedia.mg/story/"][href*="utm_source=feed_related"] ~ a[href*="utm_source=feed_related"])
 ettoday.net##div[class$="hot-news"]
 ettoday.net##div[class^="block block_1"]
 ettoday.net##div[id="et_sticky_pc"]

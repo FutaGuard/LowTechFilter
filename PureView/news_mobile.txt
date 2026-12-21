@@ -187,6 +187,9 @@ worldjournal.com##section[class="footer-social"]
 ! Ettoday
 ettoday.net##div[id="manual_links"]
 ettoday.net##div[id="recomm-news"]
+[$path=/news]ettoday.net##.c1 > .clip-video
+[$path=/news]ettoday.net##.et_epaper_box_m
+[$path=/news]ettoday.net##.story p:has(> a[href^="https://www.mirrormedia.mg/story/"][href*="utm_source=feed_related"] ~ a[href*="utm_source=feed_related"])
 ettoday.net##div[class^="etvideo_collect_2"]
 ettoday.net##div[class="block block_1"]
 ettoday.net##div[class="block block_2"]
