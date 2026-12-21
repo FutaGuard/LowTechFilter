@@ -234,6 +234,8 @@
 ||eiinivonlce-tw-gov.com^
 ||notice-tw.com^
 ||postmaster-tw-serve.com^
+||sendgrid.net^
+||nat-einvoice17.tpktr0b9.com^
 
 ||discord-i.com^
 ||viewty.xyz^
