@@ -50,6 +50,7 @@ health.udn.com###overlay_show_box
 ! 自由時報
 ltn.com.tw##div[data-desc="內廣"]
 ltn.com.tw##div[class="idle_lightbox_target"]
+||cache.ltn.com.tw/js/rwd_idlepage.js
 news.ltn.com.tw#%#//scriptlet('set-cookie', 't_gid', '1')
 ltn.com.tw#%#//scriptlet('set-cookie-reload', 'softPush', '1')
 news.ltn.com.tw#%#//scriptlet('set-local-storage-item', 'taboola global:local-storage-keys', 'emptyObj')
