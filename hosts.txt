@@ -98,8 +98,14 @@
 ||fcvxzda.eu.cc^
 ||wep-tel-zsp.top^
 ||wea-tel-cxe.top^
+||wea-tsel-opz.top^
 ||hiddenbar.app^
 ||hiddenbar.app^
+
+! iCLoud 釣魚
+||ujmyhnbg.eu.cc^
+||edcrfvtg.eu.cc^
+||rfvtgbyh.eu.cc^
 
 ! 密碼管理軟體釣魚
 ||paydayloansplantationfl.com^
