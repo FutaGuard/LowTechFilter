@@ -242,6 +242,7 @@
 ||postmaster-tw-serve.com^
 ||sendgrid.net^
 ||nat-einvoice17.tpktr0b9.com^
+||servebirch-tw.shop^
 
 ||discord-i.com^
 ||viewty.xyz^
