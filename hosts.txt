@@ -99,6 +99,7 @@
 ||wep-tel-zsp.top^
 ||wea-tel-cxe.top^
 ||wea-tsel-opz.top^
+||web-tg-khgb.gu.cc^
 ||hiddenbar.app^
 ||hiddenbar.app^
 
