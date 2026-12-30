@@ -292,6 +292,7 @@
 ||d9h7.top^
 ||jaif.top^
 ||iopenmallbyt.com^
+||rasteg.top^
 
 ||shovel-heroes.com^
 ||uts-front.line-apps.com^
