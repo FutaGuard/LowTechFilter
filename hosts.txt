@@ -259,6 +259,7 @@
 ||postchunghwa-tw.sytes.net^
 
 ! 詐騙清單
+||tes-toel-skc.top^
 ||blockvc.com^
 ||coinx.ai^
 ||www.discf.com^
