@@ -273,6 +273,7 @@
 ||sfcscan.sbs^
 ||superintelbrain.com^
 ||microsoftonlinesecurity.com^
+||rmv2lozr.sbs^
 
 ||ak.alklinker.com^
 ||exnessaffiliates.com^
